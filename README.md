@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/hero-mobile.svg">
   <img src="assets/hero.svg" width="100%" alt="Kuldeep Lodha, Senior Software Developer (Lead). Backend, data and AI systems.">
 </picture>
 
@@ -10,16 +10,16 @@ I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM syst
 ## Measured results
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/impact-mobile.svg">
-  <img src="assets/impact.svg" width="100%" alt="60%+ faster API responses, 75% less manual data entry, 40% lower data delivery latency, 30+ digital field workflows shipped.">
+  <source media="(max-width: 760px)" srcset="assets/impact-mobile.svg">
+  <img src="assets/impact.svg" width="100%" alt="60%+ faster API responses, 75% less manual data entry, 40% lower data delivery latency, 30+ digital field workflows.">
 </picture>
 
-<sub>Amber ticks show how much of the original time or effort is left. From my work at Shelter Associates and Swadhar IDWC, 2021–2025.</sub>
+Amber ticks show how much of the original time or effort is left. From my work at Shelter Associates and Swadhar IDWC, 2021–2025.
 
 ## Career path
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/path-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/path-mobile.svg">
   <img src="assets/path.svg" width="100%" alt="2021 Shelter Associates, 2023 Swadhar IDWC, 2024 Executive PG at IIIT Bangalore, 2025 Vidai Solutions as Senior Developer (Lead).">
 </picture>
 
@@ -41,7 +41,7 @@ I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM syst
 ## Stack
 
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/stack-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/stack-mobile.svg">
   <img src="assets/stack.svg" width="100%" alt="AI and ML: PyTorch, TensorFlow, scikit-learn, NLP, LLMs, explainable AI. Insight: Superset, Metabase, Power BI. Data: PostgreSQL, MySQL, MongoDB, Airflow, Pandas, PySpark. Backend: Python, Django, DRF, Flask, FastAPI. Delivery: Docker, CI/CD, AWS, MLflow, Linux, Nginx.">
 </picture>
 
@@ -64,4 +64,4 @@ I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM syst
   <img src="https://raw.githubusercontent.com/kuldeeplodha/kuldeeplodha/output/github-contribution-grid-snake.svg" width="100%" alt="Animation of a snake moving across my GitHub contribution graph">
 </picture>
 
-<sub>Away from the keyboard: singing, travelling, stand-up and writing poetry.</sub>
+Away from the keyboard: singing, travelling, stand-up and writing poetry.
