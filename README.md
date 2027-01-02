@@ -3,7 +3,7 @@
   <img src="assets/hero.svg" width="100%" alt="Kuldeep Lodha, Senior Software Developer (Lead). Backend, data and AI systems.">
 </picture>
 
-I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM systems in Python and Django.
+I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM systems in Python and Django. I also handle database-to-database migrations of hospital data.
 
 Before that, I spent four years at **Shelter Associates**, building the platform it uses to map and survey informal settlements across Indian cities. I took features from design to deployment, automated the flow of field data into the database, and cut API response time from about 2 minutes to 40 seconds.
 
@@ -27,12 +27,14 @@ Amber ticks show how much of the original time or effort is left. From my work a
   <img src="assets/path.svg" width="100%" alt="2021 Shelter Associates, 2023 Swadhar IDWC, 2024 Executive PG at IIIT Bangalore, 2025 Vidai Solutions as Senior Developer (Lead).">
 </picture>
 
-- **Vidai Solutions:** lead backend developers across EMR, billing and CRM, and own API performance, integrations and code review.
+- **Vidai Solutions:** lead backend developers across EMR, billing and CRM.
+  - **Hospital data migration:** moved hospitals' data from one database to another.
+  - **Engineering:** API performance, LinkedIn and Google integrations, and code review.
 - **Shelter Associates:** built and ran features across a Django and PostGIS platform for slum data.
   - **Field data sync:** scripts that pull survey data from Avni into the database, cutting manual entry by 75%.
   - **Maps:** spatial pages and GIS downloads for settlement data, with new cities added as the work grew.
-  - **Dashboards:** household, toilet and COVID-19 survey data, plus Superset and Metabase for 5+ program teams.
-  - **Pipelines:** ETL for household member data, with Airflow replacing legacy cron jobs.
+  - **Dashboards and ETL:** designed dashboards along with the ETL pipelines that feed them, in Superset and Metabase, for 5+ program teams. Airflow replaced the legacy cron jobs.
+  - **Survey data:** household, toilet and COVID-19 reporting.
   - **Language:** English and Marathi support on the map pages.
 - **Swadhar IDWC:** replaced manual data entry with Avni-based collection, automated SQL reports and trained staff.
 
