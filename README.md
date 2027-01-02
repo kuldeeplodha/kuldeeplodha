@@ -1,36 +1,67 @@
-![Kuldeep's GitHub Banner](https://github.com/kuldeeplodha/kuldeeplodha/blob/main/media/eat-sleep-code-repeat-black-background-programmer-quotes-3440x1440-5947.jpg)
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Kuldeep Lodha, Senior Software Developer (Lead). Backend, data and AI systems.">
+</picture>
 
-<h1 align="center">Hi 👋, I'm Kuldeep Lodha</h1>
-<h3 align="center">A passionate software developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kuldeeplodha&label=Profile%20views&color=0e75b6&style=flat" alt="kuldeeplodha" /> </p>
+I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM systems in Python and Django. Before that I spent four years turning paper surveys and slow reports into working software for NGOs in Pune. My research is in explainable NLP for languages with little training data.
 
-- 🔭 I’m currently working on [Shelter Web App](https://github.com/ShelterAssociates/Shelter)
+**[Portfolio](https://kuldeeplodha.github.io/kuldeep-portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kuldeeplodha)** &nbsp;·&nbsp; **[Writing](https://kuldeeplodha.github.io/kuldeep-portfolio/blog/)** &nbsp;·&nbsp; **[HackerRank](https://www.hackerrank.com/kuldeeplodha04)** &nbsp;·&nbsp; **[Email](mailto:kuldeeplodha04@gmail.com)**
 
-- 🌱 I’m currently doing MS In **Machine Learning and Artificial intelligence**
+## Measured results
 
-- 💬 Ask me about **python, pandas, data analysis, Django**
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/impact-mobile.svg">
+  <img src="assets/impact.svg" width="100%" alt="60%+ faster API responses, 75% less manual data entry, 40% lower data delivery latency, 30+ digital field workflows shipped.">
+</picture>
 
-- 📫 How to reach me **kuldeeplodha04@gmail.com**
+<sub>Amber ticks show how much of the original time or effort is left. From my work at Shelter Associates and Swadhar IDWC, 2021–2025.</sub>
 
-- ⚡ Fun fact **singing, Traveling, Stand-up, and Writing poetry.**
+## Career path
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kuldeeplodha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kuldeeplodha" height="30" width="40" /></a>
-<a href="https://kaggle.com/kuldeep lodha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="kuldeep lodha" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/kuldeeplodha04" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="kuldeeplodha04" height="30" width="40" /></a>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/path-mobile.svg">
+  <img src="assets/path.svg" width="100%" alt="2021 Shelter Associates, 2023 Swadhar IDWC, 2024 Executive PG at IIIT Bangalore, 2025 Vidai Solutions as Senior Developer (Lead).">
+</picture>
+
+- **Vidai Solutions:** lead backend developers across EMR, billing and CRM, and own API performance, integrations and code review.
+- **Shelter Associates:** built Django services, moved legacy cron jobs to Airflow, and shipped dashboards to 5+ program teams.
+- **Swadhar IDWC:** replaced manual data entry with Avni-based collection, automated SQL reports and trained staff.
+
+## Selected work
+
+<p align="center">
+  <a href="https://github.com/ShelterAssociates/Shelter"><img src="assets/card-shelter.svg" width="410" alt="Shelter: open-source mapping of informal settlements. Django, PostgreSQL, Airflow."></a>
+  <a href="https://github.com/kuldeeplodha/kuldeep-portfolio"><img src="assets/card-portfolio.svg" width="410" alt="kuldeep-portfolio: one site, four views of my career. React, TypeScript, FastAPI."></a>
+  <a href="https://github.com/kuldeeplodha/Neural-Networks-Project---Gesture-Recognition"><img src="assets/card-gesture.svg" width="410" alt="Gesture recognition from video. TensorFlow, Keras."></a>
+  <a href="https://github.com/kuldeeplodha/Capstone--Sentiment-Based-Product-Recommendation-System"><img src="assets/card-recommend.svg" width="410" alt="Sentiment-based product recommender. scikit-learn, NLP."></a>
+  <a href="https://github.com/kuldeeplodha/NLP-Automatic-ticket-classification-case-study"><img src="assets/card-tickets.svg" width="410" alt="Ticket classification with topic modelling. NMF, scikit-learn."></a>
+  <a href="https://kuldeeplodha.github.io/kuldeep-portfolio/?role=ai"><img src="assets/card-research.svg" width="410" alt="Explainable NLP for low-resource and multilingual settings. MS thesis research."></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+## Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kuldeeplodha&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="muhammedh-shadir" /></p>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack.svg" width="100%" alt="AI and ML: PyTorch, TensorFlow, scikit-learn, NLP, LLMs, explainable AI. Insight: Superset, Metabase, Power BI. Data: PostgreSQL, MySQL, MongoDB, Airflow, Pandas, PySpark. Backend: Python, Django, DRF, Flask, FastAPI. Delivery: Docker, CI/CD, AWS, MLflow, Linux, Nginx.">
+</picture>
 
+## Writing
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kuldeeplodha&show_icons=true&locale=en" alt="kuldeeplodha" /></p>
+- [Production RAG: retrieval quality, evaluation and cost control](https://kuldeeplodha.github.io/kuldeep-portfolio/blog/production-rag-retrieval-evaluation-and-cost-control)
+- [Building reliable AI agents: context, tools, memory and evals](https://kuldeeplodha.github.io/kuldeep-portfolio/blog/building-reliable-ai-agents)
+- [MCP explained: how AI agents connect to real-world tools](https://kuldeeplodha.github.io/kuldeep-portfolio/blog/mcp-explained-ai-agents-tools)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kuldeeplodha&" alt="kuldeeplodha" /></p>
-</br>
- 
-  ![Snake animation](https://github.com/kuldeeplodha/kuldeeplodha/blob/output/github-contribution-grid-snake-dark.svg)
+## Education
+
+**MS, Machine Learning and AI** · Liverpool John Moores University<br>
+**Executive PG, Machine Learning and AI** · IIIT Bangalore<br>
+**B.Tech, Computer Science** · Hitkarini College of Engineering & Technology
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuldeeplodha/kuldeeplodha/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/kuldeeplodha/kuldeeplodha/output/github-contribution-grid-snake.svg" width="100%" alt="Animation of a snake moving across my GitHub contribution graph">
+</picture>
+
+<sub>Away from the keyboard: singing, travelling, stand-up and writing poetry.</sub>
