@@ -3,7 +3,11 @@
   <img src="assets/hero.svg" width="100%" alt="Kuldeep Lodha, Senior Software Developer (Lead). Backend, data and AI systems.">
 </picture>
 
-I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM systems in Python and Django. Before that I spent four years turning paper surveys and slow reports into working software for NGOs in Pune. My research is in explainable NLP for languages with little training data.
+I lead a backend team at **Vidai Solutions**, building EMR, billing and CRM systems in Python and Django.
+
+Before that, I spent four years at **Shelter Associates**, building the platform it uses to map and survey informal settlements across Indian cities. I took features from design to deployment, automated the flow of field data into the database, and cut API response time from about 2 minutes to 40 seconds.
+
+My research is in explainable NLP for languages with little training data.
 
 **[Portfolio](https://kuldeeplodha.github.io/kuldeep-portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kuldeeplodha)** &nbsp;·&nbsp; **[Writing](https://kuldeeplodha.github.io/kuldeep-portfolio/blog/)** &nbsp;·&nbsp; **[HackerRank](https://www.hackerrank.com/kuldeeplodha04)** &nbsp;·&nbsp; **[Email](mailto:kuldeeplodha04@gmail.com)**
 
@@ -24,7 +28,12 @@ Amber ticks show how much of the original time or effort is left. From my work a
 </picture>
 
 - **Vidai Solutions:** lead backend developers across EMR, billing and CRM, and own API performance, integrations and code review.
-- **Shelter Associates:** built Django services, moved legacy cron jobs to Airflow, and shipped dashboards to 5+ program teams.
+- **Shelter Associates:** built and ran features across a Django and PostGIS platform for slum data.
+  - **Field data sync:** scripts that pull survey data from Avni into the database, cutting manual entry by 75%.
+  - **Maps:** spatial pages and GIS downloads for settlement data, with new cities added as the work grew.
+  - **Dashboards:** household, toilet and COVID-19 survey data, plus Superset and Metabase for 5+ program teams.
+  - **Pipelines:** ETL for household member data, with Airflow replacing legacy cron jobs.
+  - **Language:** English and Marathi support on the map pages.
 - **Swadhar IDWC:** replaced manual data entry with Avni-based collection, automated SQL reports and trained staff.
 
 ## Selected work
